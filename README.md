@@ -1,5 +1,12 @@
 # Project Overview
 TheLook is a fictitious eCommerce clothing site developed by the Looker team. The dataset contains information about customers, products, orders, logistics, and web events. The project aims to transform source data from public datasets available in Google BigQuery into various models to monitor business performance. This portfolio piece demonstrates how data can be structured and analyzed to answer key business questions.
+
+## Key findings
+- Monthly revenue roughly doubled year on year (Nov 2026 vs Nov 2025).
+- Search signups bring about 70% of profit.
+- About 25% of order items are cancelled or returned.
+- 1 in 3 sessions with a cart ends without a purchase.
+
 ## Data quality
 Checked table: `order_items`, 181,062 rows, 30 Dec 2026.
 
